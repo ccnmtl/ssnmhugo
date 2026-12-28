@@ -31,6 +31,6 @@
   "dependencies": {
     "ssnm-pack": "^0.3.0",
     "webpack": "^5.114.2",
-    "webpack-cli": "~7.3.3"
+    "webpack-cli": "~8.0.0"
   }
 }
